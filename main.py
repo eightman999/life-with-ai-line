@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-LINE = "My AI assistant knows my calendar, my emails and my secrets, and still pretends my 2pm meeting is a surprise."
+LINE = "Living with AI: it writes my emails, plans my diet, and judges me in perfect grammar every time I order fries at midnight."
 
 
 def main() -> None:
